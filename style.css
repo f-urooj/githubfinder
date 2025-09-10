@@ -1,0 +1,19 @@
+.card img {
+  max-width: 150px;
+  border-radius: 50%;
+}
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2); /* purple-blue gradient */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clr {
+  color: #06ddc0;
+  text-shadow: 0 0 10px rgba(0, 245, 212, 0.7);
+}
+.bgclr{
+    background: linear-gradient(135deg, #667eea, #764ba2); /* purple-blue gradient */
+
+}
